@@ -7,5 +7,17 @@
   → そういうものです．　端末でパスワードを聞かれる場合は，キーボードを押しても文字はでません．でも表示されてないだけで入力はされています．
 
 * github から clone しても落ちてこない
-  → ssh でURLコピーしてますか？ https だと ied の仕様で落ちてきません．
+  → ssh コピーでURLをコピーしてますか？ https コピーだと落ちてきません．
+
+* push が上手くいかない．　``git remote -v`` とかで， ssh 経由でダウンロードしているかをまず調べましょう
+
+  ``origin git@github.com:ShounoClassML/...`` という感じであれば， ssh でダウンロードしています．
+
+  ``origin https://github.com/ShounoClassML/...`` とかであれば https でダウンロードしているので， たぶん，別のディレクトリ掘って新しくクローンし直したほうが早そうです．
+
+  それでも駄目なら ssh 接続を確認してください． ``ssh -T git@github.com`` とやって接続を直接確かめてください．
+
+  鍵が設定されていれば，　``Hi (アカウント名)! You've successfully authenticated, but...`` とかいう軽いノリの自動返信がかえってきます．
+
+  上手く設定されていないと ``Permission denied(publickey)`` というそっけない返事が帰ってくるので，この場合は鍵の登録をやり直してください．
 
