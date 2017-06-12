@@ -34,6 +34,6 @@
 
   * public key が permission denied といって拒否される場合は、鍵の登録を ``ssh -T git@github.com`` で確認をしてください。登録が今使っている端末で設定されていれば、軽いノリの自動返信が返ってきます(上記参照)
 
-  * github に push しようとしたら、
+  * github に push しようとしたら、fast-forward 
 
 
