@@ -17,21 +17,20 @@
 
     を行う必要があるみたいです．
 
-  * ssh コピーでURLをコピーしてますか？ https コピーだと落ちてきません
-
+  * ssh コピーでURLをコピーしてますか？ https コピーだと落ちてきません。
     ``git remote -v`` とかで， ssh 経由でダウンロードしているかをまず調べましょう
 
-    ``origin git@github.com:ShounoClassML/...`` という感じであれば， ssh でダウンロードしています．
+      * ``origin git@github.com:ShounoClassML/...`` という感じであれば， ssh でダウンロードしています．
 
-    ``origin https://github.com/ShounoClassML/...`` とかであれば https でダウンロードしているので， たぶん，別のディレクトリ掘って新しくクローンし直したほうが早そうです．
+      * ``origin https://github.com/ShounoClassML/...`` とかであれば https でダウンロードしているので， たぶん，別のディレクトリ掘って新しくクローンし直したほうが早そうです．
 
     それでも駄目なら ssh 接続を確認してください． ``ssh -T git@github.com`` とやって接続を直接確かめてください．
-
     鍵が設定されていれば，　``Hi (アカウント名)! You've successfully authenticated, but...`` とかいう軽いノリの自動返信がかえってきます．
-
     上手く設定されていないと ``Permission denied(publickey)`` というそっけない返事が帰ってくるので，この場合は鍵の登録をやり直してください．
  
 * push がうまくできない
 
-  * 
+  * 作業しているディレクトリは正しいですか?  **現在作業しているディレクトリ** で ``git remote -v`` を行うことでで、github と紐づけられているか確認してください。正しく紐づけられていれば、上記のような ``origin git@github....`` という表示が得られるはずです。
+
+  * public key が permission denied といって拒否される場合は、鍵の登録を ``ssh -T git@github.com`` で確認をしてください。登録が今使っている端末で設定されていれば、軽いノリの
 
