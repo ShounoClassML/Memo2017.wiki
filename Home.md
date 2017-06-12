@@ -8,11 +8,12 @@
 
 * github から clone しても落ちてこない
 
-  * Proxy を設定してください，IED はプライベートネットの内側にいるので proxy を使って越える必要があります。
+  * Proxy を設定していますか? していない場合は、Proxy を設定してください，IED はプライベートネットの内側にいるので proxy を使って越える必要があります。
 
-    ``setenv http_proxy http://proxy.uec.ac.jp:8080``
-
-    ``setenv https_proxy http://proxy.uec.ac.jp:8080``
+    ```shell
+    setenv http_proxy http://proxy.uec.ac.jp:8080
+    setenv https_proxy http://proxy.uec.ac.jp:8080
+    ```
 
     を行う必要があるみたいです．
 
