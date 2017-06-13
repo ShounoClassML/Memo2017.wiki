@@ -37,7 +37,7 @@
   * github に push しようとしたら、fast-forward で push できないと言われる場合 ``![rejected] master->master(non-fast-foward)`` は、正しくは Non-Fast-Forward Push しないといけないのですが([ここらへん](http://linux.keicode.com/prog/git-resolve-non-fast-forward-push-problem.php)参照)、正直めんどうです。
 
 
-    * 
+    * この問題は、
 
 一人で開発している場合、現在作業しているブランチ名をかえるか、github の方のブランチを消して、最初からやりなおす方が楽かも知れません。この場合は github の branch ボタンをおして、コンフリクトしているブランチを消してしまう(ゴミ箱アイコンを押す) という操作をすると良いかもしれません。 もちろん自分の行った変更を反映したファイルはとっておくことは、重要です。
 
