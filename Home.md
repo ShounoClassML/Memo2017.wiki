@@ -8,7 +8,7 @@
 ### 課題２
 課題2-2 の主旨は， **スペクトログラムを自前で作って表示させる** です． 
 ですので， scipy.signal.spectrogram を使ったり, matplotlib.pylab.specgram を使わないで自前で作ってください．
-ヒントのコードはこっち→ https://github.com/ShounoClassML/Q2hint/blob/master/sample.py
+ヒントのコードはこっち→ https://github.com/ShounoClassML/Q2hint/
 
 ## 提出関連
 
